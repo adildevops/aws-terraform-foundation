@@ -11,3 +11,15 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 .terraform.lock.hcl
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.pem
+*.key
+terraform.tfvars
+*.auto.tfvars
+envs/*/*.s3.tfbackend
+crash.log
+.DS_Store
